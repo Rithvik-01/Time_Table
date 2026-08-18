@@ -23,12 +23,12 @@
             background: #fff;
             border-radius: 8px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            padding: 1px; /* to ensure border-radius wraps the table */
+            padding: 1px;
         }
         table {
             border-collapse: collapse;
             width: 100%;
-            min-width: 1200px; /* Ensures scrolling on small screens instead of squishing */
+            min-width: 1200px;
         }
         th, td {
             border: 1px solid #e0e0e0;
@@ -57,8 +57,6 @@
             font-weight: bold;
             color: #2c3e50;
         }
-        
-        /* Specific Styles for Data Hierarchy */
         .course {
             font-weight: 700;
             color: #2980b9;
@@ -83,8 +81,6 @@
         .empty-slot {
             color: #bdc3c7;
         }
-
-        /* 2-Hour Lab Session Highlight */
         .lab-session {
             background-color: #e8f5e9 !important;
             border: 2px solid #4caf50 !important;
@@ -124,7 +120,7 @@
                     <td class="empty-slot">-</td>
                     <td>
                         <div class="course">PE3 - GMDD</div>
-                        <div class="room">3220-BL3-SF</div>
+                        <div class="room">11201-BL11-SF</div>
                         <div class="faculty">Dr. Vijaya Chandra Jadala</div>
                     </td>
                     <td>
@@ -169,7 +165,11 @@
                         <div class="room">3208-BL3-SF</div>
                         <div class="faculty">Tejaswini (PhD Scholar)</div>
                     </td>
-                    <td class="empty-slot">-</td>
+                    <td>
+                        <div class="course">PE3 - GMDD</div>
+                        <div class="room">11206-BL11-SF</div>
+                        <div class="faculty">Dr. Vijaya Chandra Jadala</div>
+                    </td>
                     <td class="empty-slot">-</td>
                 </tr>
 
@@ -183,8 +183,8 @@
                     <td class="empty-slot">-</td>
                     <td>
                         <div class="course">PE2 - AVR</div>
-                        <div class="room">3220-BL3-SF</div>
-                        <div class="faculty">Dr. Rahul Mishra</div>
+                        <div class="room">3217-BL3-SF</div>
+                        <div class="faculty">Dr. Choppara Prashanth</div>
                     </td>
                     <td colspan="2" class="lab-session">
                         <div class="course">PE2 - AVR (Lab)</div>
@@ -213,11 +213,7 @@
                         <div class="faculty">Mr. Devender Rondla</div>
                     </td>
                     <td class="empty-slot">-</td>
-                    <td>
-                        <div class="course">PE3 - GMDD</div>
-                        <div class="room">3220-BL3-SF</div>
-                        <div class="faculty">Dr. Vijaya Chandra Jadala</div>
-                    </td>
+                    <td class="empty-slot">-</td>
                     <td class="empty-slot">-</td>
                 </tr>
             </tbody>
